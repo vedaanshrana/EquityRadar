@@ -19,6 +19,7 @@ EquityRadar maintains a structured record of what company managements promise on
 | **Primary Stack**    | TypeScript monorepo (`pnpm`), React 19, Vite, Tailwind v4, TanStack Query, Hono, Supabase (Postgres + Storage), Vercel |
 | **Timezone & Units** | IST (`Asia/Kolkata`, absolute timestamps) · ₹ crore (Indian digit grouping, true minus sign)                           |
 | **Status**           | v2.1 — Functional open-source prototype (single-user / portfolio-scoped)                                               |
+| **License**          | [MIT](LICENSE)                                                                                                         |
 
 ---
 
@@ -343,4 +344,5 @@ pnpm --filter @equityradar/api test:live   # Requires live Supabase credentials 
 ## 14. Security & Disclaimer
 
 - Source PDFs and exchange downloads are git-ignored (`*.pdf`). No API keys or secrets are stored in this repository.
+- **License:** Released under the [MIT License](LICENSE).
 - **Disclaimer:** EquityRadar is provided strictly for educational, research, and portfolio-monitoring demonstration purposes. Verify all financial figures against official NSE/BSE filings before making investment decisions.
