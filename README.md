@@ -4,7 +4,7 @@
 
 EquityRadar maintains a structured record of what company managements promise on earnings calls, checks every new exchange filing and quarterly result against it deterministically in code, and surfaces governance events first. Every figure traces to a primary disclosure and a page number. When EquityRadar lacks data or cannot verify a claim, it says so instead of guessing.
 
-> **Live demo:** _https://equityradar-black.vercel.app/_  
+> **Live demo:** _https://equityradar-ochre.vercel.app/_  
 > **Not investment advice:** EquityRadar is an open-source research and monitoring tool. It provides no buy/sell/hold recommendations, price targets, or consensus estimates.
 
 ---
