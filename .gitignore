@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+# never commit source PDFs or exchange filings
+*.pdf
+
+# AI chat history and databases (contain API keys and logs)
+AI Chat History/
+ai-history/
+*.db
+*.jsonl
